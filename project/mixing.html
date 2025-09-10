@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8"/>
+<title>منصتي الزراعية - الهاتف</title>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<meta content="منصتك الزراعية الشاملة.. من التربة إلى السوق. ابحث عن المنتجات والإرشادات والدعم المناسب لمزرعتك." name="description"/>
+<link href="css/mobile-only.css" rel="stylesheet"/>
+<link href="css/mixing.css" rel="stylesheet"/></head>
+<body class="mobile-only"><div class="page-header"><a class="back-btn" href="index.html">⬅</a><h2>دليل خلط المبيدات والأسمدة</h2></div>
+<!-- شريط حالة الاتصال -->
+<div aria-live="polite" class="net-banner" hidden="" id="netBanner"></div>
+<!-- الشريط العلوي المخصص للهواتف -->
+<!-- شريط البحث المخصص للهواتف -->
+<section class="mobile-search">
+<div aria-expanded="false" aria-haspopup="listbox" aria-owns="searchResults" class="search" role="combobox">
+<input aria-activedescendant="" aria-autocomplete="list" aria-controls="searchResults" autocomplete="off" id="searchInput" inputmode="search" placeholder="ابحث عن منتج، توجيه، سؤال أو شركة…" type="search"/>
+<button aria-label="مسح البحث" class="search-clear" hidden="" id="searchClear" type="button">×</button>
+<button aria-label="البحث بالصورة" class="camera-btn" id="cameraBtn">📷</button>
+</div>
+<ul class="search-results" hidden="" id="searchResults" role="listbox"></ul>
+</section>
+<!-- بانر رئيسي للهاتف -->
+
+<!-- الأقسام الرئيسية مصممة للهواتف -->
+<!-- قسم المنتجات الشائعة للهاتف -->
+
+<!-- تذييل الصفحة للهاتف -->
+<section class="page-content sections"><div class="page-body"><h2>4. دليل خلط المبيدات والأسمدة</h2>
+<h3>الشرح</h3>
+تطبيق أو أداة إلكترونية توفر للمزارع معلومات دقيقة وآمنة حول إمكانية خلط أنواع مختلفة من المبيدات أو الأسمدة معًا دون causing harm.
+
+<h3>أهميته القصوى</h3>
+<ul>
+<li>منع الخسائر الاقتصادية: الخلط غير المتوافق قد يدمر المحصول.</li>
+<li>السلامة: بعض المخاليط قد تنتج أبخرة سامة أو تسبب انفجارات.</li>
+<li>كفاءة التكاليف: يحسن من فعالية المواد ويقلل من عدد مرات الرش.</li>
+</ul>
+<h3>ما يجب أن يوفره</h3>
+<ul>
+<li>قاعدة بيانات قابلة للبحث: عن أي مادتين أو أكثر.</li>
+<li>نتيجة واضحة: (متوافق - غير متوافق - متوافق بشروط).</li>
+<li>إرشادات الخلط: في حالة التوافق، يوضح الترتيب الصحيح للإضافة وطريقة الخلط.</li>
+<li>تحذيرات السلامة: في حالة عدم التوافق، يشرح المخاطر الناتجة (تفتيت المستحلب، ترسيب، سمية).</li>
+<li>ماسح ضوئي للباركود: لمسح رموز المنتجات مباشرةً.</li>
+<li>توصيات بديلة: في حالة عدم توافق مادتين، يقترح بدائل آمنة.</li>
+<li>شرح عواقب الخلط غير الصحيح: بصور أو فيديوهات توضيحية.</li>
+</ul>
+
+---</div></section><section class="page-content sections" id="mixing-app"></section>
+<!-- نافذة تسجيل الدخول (مصممة للهاتف) -->
+<div class="modal" id="loginModal" style="display:none;">
+<div class="modal-content">
+<h2>تسجيل الدخول</h2>
+<form id="loginForm">
+<label for="role">نوع الحساب:</label>
+<select id="role" required="">
+<option value="">-- اختر --</option>
+<option value="visitor">زائر</option>
+<option value="farmer">مزارع</option>
+<option value="premium_farmer">مزارع مميز</option>
+<option value="retailer">تاجر تجزئة</option>
+<option value="distributor">موزع</option>
+</select>
+<div id="extraFields"></div>
+<button type="submit">دخول</button>
+</form>
+<p id="message"></p>
+</div>
+</div>
+<script src="js/auth.js"></script>
+<script src="js/mobile-main.js"></script>
+<script src="data/pesticides.js"></script>
+<script src="data/fertilizers.js"></script>
+<script src="data/seeds.js"></script>
+<script src="js/search.js"></script>
+<script src="js/mixing.js"></script></body>
+</html>
